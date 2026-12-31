@@ -1,101 +1,32 @@
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/cover-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/cover-light.svg">
-    <img src="assets/cover-light.svg" width="100%" alt="Case file 221B. Agrim Bansal. I like building things, both techy and not.">
-  </picture>
-</p>
+<p><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" align="top" alt="Agrim Bansal, in letters cut from newspapers. CSE, IIT Delhi."></picture><a href="https://can-you-beat-sherlock.vercel.app/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/sherlock-dark.svg"><img src="assets/sherlock-light.svg" width="50%" align="top" alt="Can You Beat Sherlock?"></picture></a><a href="https://github.com/Agrim-Bansal/COL-215"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/road-dark.svg"><img src="assets/road-light.svg" width="50%" align="top" alt="Road Fighter"></picture></a><a href="https://github.com/artemis-interiit/Artemis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/artemis-dark.svg"><img src="assets/artemis-light.svg" width="50%" align="top" alt="Artemis"></picture></a><a href="https://github.com/Agrim-Bansal/PaintRight"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paint-dark.svg"><img src="assets/paint-light.svg" width="50%" align="top" alt="PaintRight"></picture></a><picture><source media="(prefers-color-scheme: dark)" srcset="assets/mouse-dark.svg"><img src="assets/mouse-light.svg" width="50%" align="top" alt="Micromouse"></picture><a href="https://projects.agrimbansal.com/PagedAttention/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/paged-dark.svg"><img src="assets/paged-light.svg" width="50%" align="top" alt="PagedAttention"></picture></a><a href="https://agrimbansal.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-site-dark.svg"><img src="assets/link-site-light.svg" width="25%" align="top" alt="Website"></picture></a><a href="mailto:dev@agrimbansal.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-mail-dark.svg"><img src="assets/link-mail-light.svg" width="25%" align="top" alt="Email"></picture></a><a href="https://linkedin.com/in/agrim-bansal"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-linkedin-dark.svg"><img src="assets/link-linkedin-light.svg" width="25%" align="top" alt="LinkedIn"></picture></a><a href="./Resume%20v3.pdf"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/link-resume-dark.svg"><img src="assets/link-resume-light.svg" width="25%" align="top" alt="Resume"></picture></a></p>
 
-Agrim Bansal. CSE at IIT Delhi.
-
-I like building things, both techy and not. A micromouse on a board I designed. A racing game in Verilog. An Android editor that runs diffusion models on the phone. A murder mystery you can lose to Sherlock.
-
-[agrimbansal.com](https://agrimbansal.com) · [dev@agrimbansal.com](mailto:dev@agrimbansal.com) · [LinkedIn](https://linkedin.com/in/agrim-bansal) · [resume](./Resume%20v3.pdf)
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/log-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="assets/log-light.svg">
-    <img src="assets/log-light.svg" width="100%" alt="Interview log: what I build, why the Sherlock game, how to reach me.">
-  </picture>
-</p>
-
-## Exhibits
-
-<p align="center">
-  <a href="https://can-you-beat-sherlock.vercel.app/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/exhibit-p1-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/exhibit-p1-light.svg">
-      <img src="assets/exhibit-p1-light.svg" width="49%" alt="Exhibit P-1. Can You Beat Sherlock?">
-    </picture>
-  </a>
-  <a href="https://github.com/Agrim-Bansal/COL-215">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/exhibit-h2-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/exhibit-h2-light.svg">
-      <img src="assets/exhibit-h2-light.svg" width="49%" alt="Exhibit H-2. Road Fighter">
-    </picture>
-  </a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/artemis-interiit/Artemis">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/exhibit-s1-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/exhibit-s1-light.svg">
-      <img src="assets/exhibit-s1-light.svg" width="49%" alt="Exhibit S-1. Artemis">
-    </picture>
-  </a>
-  <a href="https://github.com/Agrim-Bansal/PaintRight">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="assets/exhibit-s2-dark.svg">
-      <source media="(prefers-color-scheme: light)" srcset="assets/exhibit-s2-light.svg">
-      <img src="assets/exhibit-s2-light.svg" width="49%" alt="Exhibit S-2. PaintRight">
-    </picture>
-  </a>
-</p>
-
-**P-1** [Can You Beat Sherlock?](https://github.com/Agrim-Bansal/can-you-beat-sherlock). Terminal detective game. Gemini plays the suspects. [Play](https://can-you-beat-sherlock.vercel.app/).
-
-**H-1** Micromouse. Custom PCB, LIDAR, encoders, PID, flood-fill. No public repo yet.
-
-**H-2** [Road Fighter](https://github.com/Agrim-Bansal/COL-215). COL215. VGA, sprites, rival car, Basys3.
-
-**S-1** [Artemis](https://github.com/artemis-interiit/Artemis). Inter IIT Tech Meet 14, Adobe. Local-first Android editor with on-device QWEN, FLUX, and SAM. I worked on drawing, filters, zoom, and object repositioning. Team repo: [lazy-artemis/artemis-app](https://github.com/lazy-artemis/artemis-app).
-
-**S-2** [PaintRight](https://github.com/Agrim-Bansal/PaintRight). COP290. C++/Qt vector editor. Select, draw, text, shapes, undo, SVG parse and save.
-
-**S-3** [PagedAttention](https://projects.agrimbansal.com/PagedAttention/). Manim walkthrough of the vLLM paper, for DevClub. [Repo](https://github.com/Agrim-Bansal/PagedAttention).
-
-## Also in the file
-
-- [Interactive Robotics](https://github.com/Agrim-Bansal/InteractiveRobotics). CAIC GC, 1st. 7-DOF arm in CoppeliaSim. [Live](https://interactive-robotics.vercel.app)
-- [BrainEffInterpreter](https://github.com/Agrim-Bansal/BrainEffInterpreter). Brainfuck stepper, built on a friend's dare. [Live](https://projects.agrimbansal.com/BrainEffInterpreter)
-- [Sportshub IIT Delhi](https://sportshub.iitd.ac.in). Frontend for the campus sports ERP, with DevClub and BSA.
-- [Stock Simulator](https://github.com/Agrim-Bansal/Stock-Simulator). Paper trading. [Live](https://stock-simulator-beta.vercel.app/)
-- [Gridlock](https://github.com/Agrim-Bansal/Gridlock). Flipkart Gridlock 2.0, round 2.
-- [AI Dustbin](https://github.com/Agrim-Bansal/Ai-Dustbin). YOLO sorter, servo lid, sheet metal. [Demo](https://www.youtube.com/watch?v=FYRIHkF-pGQ)
-- [Digital Enigma 2026](https://github.com/Agrim-Bansal/DigitalEnigma2026). Problem setter with Anish and Hardik.
-
-C++, Verilog, Kotlin, Python, OCaml, JavaScript, Qt, Linux, Git.
+- [Can You Beat Sherlock?](https://github.com/Agrim-Bansal/can-you-beat-sherlock) Terminal detective game. Gemini plays the suspects. [Play it](https://can-you-beat-sherlock.vercel.app/)
+- [Road Fighter](https://github.com/Agrim-Bansal/COL-215) Verilog on a Basys3, out over VGA. For COL215.
+- [Artemis](https://github.com/artemis-interiit/Artemis) Android photo editor for Inter IIT Tech Meet 14. QWEN, FLUX and SAM run on the phone. I worked on drawing, filters, zoom and object repositioning.
+- [PaintRight](https://github.com/Agrim-Bansal/PaintRight) Vector editor in C++ and Qt. Reads and writes SVG. For COP290.
+- [PagedAttention](https://github.com/Agrim-Bansal/PagedAttention) Manim walkthrough of the vLLM paper, for DevClub. [Watch](https://projects.agrimbansal.com/PagedAttention/)
+- [Interactive Robotics](https://github.com/Agrim-Bansal/InteractiveRobotics) 7-DOF arm in CoppeliaSim. 1st in the CAIC GC. [Live](https://interactive-robotics.vercel.app)
+- Micromouse. My own PCB, with LIDAR, encoders, PID and flood fill. No public repo yet.
 
 <details>
-<summary>Coursework and earlier builds</summary>
+<summary>More builds</summary>
 
-- [TimeTravellingFileSystem](https://github.com/Agrim-Bansal/TimeTravellingFileSystem). COL106.
-- [SocialNetSimulator](https://github.com/Agrim-Bansal/SocialNetSimulator). COL106.
-- [OutOfOrderProcessorSimulator](https://github.com/Agrim-Bansal/OutOfOrderProcessorSimulator). COL216.
-- [advent_of_fpga_2025](https://github.com/Agrim-Bansal/advent_of_fpga_2025). Jane Street Hardcaml.
-- [SurveyService](https://github.com/Agrim-Bansal/SurveyService). First React app. [Live](https://survey-service-xi.vercel.app/)
-- [Capt. Burnbeard](https://github.com/Agrim-Bansal/CaptBurnbeard). [Live](https://capt-burnbeard.vercel.app/)
-- [zoom-teams-mic-button](https://github.com/Agrim-Bansal/zoom-teams-mic-button). Pico mute button for Zoom and Teams.
-- [arduino-rc522rfid-gate](https://github.com/Agrim-Bansal/arduino-rc522rfid-gate). RFID servo gate.
-- [GradesFlier](https://github.com/Agrim-Bansal/GradesFlier). 2020 hackathon.
-- [Project Euler](https://github.com/Agrim-Bansal/Project-Euler). Early Python.
+- [BrainEffInterpreter](https://github.com/Agrim-Bansal/BrainEffInterpreter) Brainfuck stepper, built on a friend's dare. [Live](https://projects.agrimbansal.com/BrainEffInterpreter)
+- [Sportshub IIT Delhi](https://sportshub.iitd.ac.in) Frontend for the campus sports ERP, with DevClub and BSA.
+- [Stock Simulator](https://github.com/Agrim-Bansal/Stock-Simulator) Paper trading. [Live](https://stock-simulator-beta.vercel.app/)
+- [Gridlock](https://github.com/Agrim-Bansal/Gridlock) Flipkart Gridlock 2.0, round 2.
+- [AI Dustbin](https://github.com/Agrim-Bansal/Ai-Dustbin) YOLO sorter, servo lid, sheet metal. [Demo](https://www.youtube.com/watch?v=FYRIHkF-pGQ)
+- [Digital Enigma 2026](https://github.com/Agrim-Bansal/DigitalEnigma2026) Problem setter, with Anish and Hardik.
+- [TimeTravellingFileSystem](https://github.com/Agrim-Bansal/TimeTravellingFileSystem) and [SocialNetSimulator](https://github.com/Agrim-Bansal/SocialNetSimulator) COL106.
+- [OutOfOrderProcessorSimulator](https://github.com/Agrim-Bansal/OutOfOrderProcessorSimulator) COL216.
+- [advent_of_fpga_2025](https://github.com/Agrim-Bansal/advent_of_fpga_2025) Jane Street, in Hardcaml.
+- [zoom-teams-mic-button](https://github.com/Agrim-Bansal/zoom-teams-mic-button) Mute button for Zoom and Teams, on a Pico.
+- [arduino-rc522rfid-gate](https://github.com/Agrim-Bansal/arduino-rc522rfid-gate) RFID servo gate.
+- [SurveyService](https://github.com/Agrim-Bansal/SurveyService) First React app. [Live](https://survey-service-xi.vercel.app/)
+- [Capt. Burnbeard](https://github.com/Agrim-Bansal/CaptBurnbeard) [Live](https://capt-burnbeard.vercel.app/)
+- [GradesFlier](https://github.com/Agrim-Bansal/GradesFlier) 2020 hackathon.
+- [Project Euler](https://github.com/Agrim-Bansal/Project-Euler) Early Python.
 
 </details>
 
-Coordinator, DevClub and ACES-ACM. Technical Secretary, Satpura House.
-
-Send a simple Hi.
+Coordinator at DevClub and ACES-ACM. Technical Secretary, Satpura House.
