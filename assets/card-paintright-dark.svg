@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="200" viewBox="0 0 560 200" role="img" aria-label="PaintRight">
+  <rect width="560" height="200" rx="12" fill="#11161d"/>
+  <rect x="0.75" y="0.75" width="558.5" height="198.5" rx="11.25" fill="none" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="0" y="0" width="6" height="200" rx="3" fill="#ffb648"/>
+  <text x="28" y="36" fill="#ffb648" font-family="Liberation Mono, DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="0.6">04   COP290</text>
+  <text x="28" y="78" fill="#e6edf3" font-family="Liberation Sans, DejaVu Sans, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700">PaintRight</text>
+  <text x="28" y="112" fill="#8b949e" font-family="Liberation Sans, DejaVu Sans, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">C++/Qt SVG editor. Undo and save.</text>
+  <text x="28" y="164" fill="#7fd4ff" font-family="Liberation Mono, DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">C++  ·  Qt  ·  SVG</text>
+  
+        <rect x="412" y="40" width="112" height="120" rx="6" fill="#1c232c" stroke="#30363d"/>
+        <polyline points="432,132 441,108 459,92 477,108 486,132" fill="none" stroke="#ffb648" stroke-width="2.8"/>
+        <circle cx="432" cy="132" r="4.5" fill="#7fd4ff"/>
+        <circle cx="486" cy="132" r="4.5" fill="#7fd4ff"/>
+        <circle cx="459" cy="86" r="4.5" fill="#ffb648"/>
+        <path d="M432 132L459 86L486 132" fill="none" stroke="#7fd4ff" stroke-width="1.6"/>
+        
+</svg>

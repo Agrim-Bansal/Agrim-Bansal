@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="200" viewBox="0 0 560 200" role="img" aria-label="Road Fighter">
+  <rect width="560" height="200" rx="12" fill="#11161d"/>
+  <rect x="0.75" y="0.75" width="558.5" height="198.5" rx="11.25" fill="none" stroke="#30363d" stroke-width="1.5"/>
+  <rect x="0" y="0" width="6" height="200" rx="3" fill="#ffb648"/>
+  <text x="28" y="36" fill="#ffb648" font-family="Liberation Mono, DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="12" letter-spacing="0.6">03   COL215  ·  BASYS3</text>
+  <text x="28" y="78" fill="#e6edf3" font-family="Liberation Sans, DejaVu Sans, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="26" font-weight="700">Road Fighter</text>
+  <text x="28" y="112" fill="#8b949e" font-family="Liberation Sans, DejaVu Sans, ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="15">VGA racer on Basys3. Verilog.</text>
+  <text x="28" y="164" fill="#7fd4ff" font-family="Liberation Mono, DejaVu Sans Mono, ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13">Verilog  ·  VGA  ·  FPGA</text>
+  
+        <rect x="418" y="40" width="100" height="120" rx="6" fill="#1c232c" stroke="#7fd4ff" stroke-width="2"/>
+        <g fill="#11161d" stroke="#7fd4ff" stroke-width="1.4">
+          <rect x="430" y="54" width="18" height="18"/><rect x="458" y="54" width="18" height="18"/><rect x="486" y="54" width="18" height="18"/>
+          <rect x="430" y="82" width="18" height="18"/><rect x="458" y="82" width="18" height="18" fill="#ffb648" stroke="#ffb648"/><rect x="486" y="82" width="18" height="18"/>
+          <rect x="430" y="110" width="18" height="18"/><rect x="458" y="110" width="18" height="18"/><rect x="486" y="110" width="18" height="18"/>
+        </g>
+        <path d="M418 168h100" stroke="#ffb648" stroke-width="2"/>
+        
+</svg>
