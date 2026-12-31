@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="560" height="168" viewBox="0 0 560 168" role="img" aria-label="Exhibit S-2: PaintRight">
+  <rect width="560" height="168" fill="#f4efe4" stroke="#cdbfa6" stroke-width="2"/>
+  <rect x="0" y="0" width="10" height="168" fill="#a3261c"/>
+  <text x="28" y="36" fill="#a3261c" font-family="Liberation Mono, 'Courier New', Courier, monospace" font-size="13" letter-spacing="1.4">EXHIBIT S-2</text>
+  <text x="28" y="78" fill="#1d1a16" font-family="Liberation Serif, 'Times New Roman', Times, Georgia, serif" font-size="28">PaintRight</text>
+  <text x="28" y="112" fill="#4a4238" font-family="Liberation Sans, Arial, Helvetica, sans-serif" font-size="16">C++/Qt SVG editor for COP290.</text>
+  <text x="28" y="142" fill="#a3261c" font-family="Liberation Mono, 'Courier New', Courier, monospace" font-size="13">C++, Qt</text>
+</svg>
